@@ -1,4 +1,4 @@
-# Hi, I'm Mukta Pardikar 👋
+# Hi, I'm Mukta Pardikar 
 
 Aspiring **Data Engineer** who enjoys building data pipelines, cleaning messy data,
 and turning it into clear insights and dashboards.
@@ -31,4 +31,7 @@ and turning it into clear insights and dashboards.
 Building end-to-end ETL pipelines with Apache Airflow and PostgreSQL.
 
 ## 📫 Connect with me
-- LinkedIn: *(add your link)*
+- LinkedIn: www.linkedin.com/in/
+muktapardikar
+
+
