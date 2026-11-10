@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Mukta Pardikar 👋
 
-<!--
-**mukspardikar-cmd/mukspardikar-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Data Engineer** who enjoys building data pipelines, cleaning messy data,
+and turning it into clear insights and dashboards.
 
-Here are some ideas to get you started:
+## 🎓 Education
+**B.E.** — AISSMS College of Engineering, Pune
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Tools
+- **Languages:** Python, SQL
+- **Data Processing:** Pandas, ETL pipelines
+- **Databases:** PostgreSQL
+- **Orchestration:** Apache Airflow
+- **Visualization & BI:** Power BI, Excel, Matplotlib
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
+## 📂 Featured Projects
+- **[Mutual Fund Data Analysis](https://github.com/mukspardikar-cmd/mutual-fund-data-analysis)** —
+  Cleaned and analyzed mutual fund data with Python and Pandas, and built an
+  interactive Power BI dashboard.
+- *More data engineering projects coming soon (ETL pipelines, Airflow workflows).*
+
+## 🌱 Currently Learning
+Building end-to-end ETL pipelines with Apache Airflow and PostgreSQL.
+
+## 📫 Connect with me
+- LinkedIn: *(add your link)*
