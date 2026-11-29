@@ -22,16 +22,17 @@ and turning it into clear insights and dashboards.
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
 ## 📂 Featured Projects
+- **[Weather Data Pipeline with Apache Airflow](https://github.com/mukspardikar-cmd/weather-pipeline-airflow)** —
+End-to-end ETL pipeline that pulls live weather data for 5 Indian cities from the Open-Meteo API,
+transforms it with Pandas, and loads it into SQLite. Orchestrated hourly with Apache Airflow.
+- **[Ola Ride Insights](https://github.com/mukspardikar-cmd/ola-ride-insights)** —
+SQL, EDA, Power BI and Streamlit analytics on 103K Ola ride bookings (Bengaluru, July 2024).
 - **[Mutual Fund Data Analysis](https://github.com/mukspardikar-cmd/mutual-fund-data-analysis)** —
-  Cleaned and analyzed mutual fund data with Python and Pandas, and built an
-  interactive Power BI dashboard.
-- *More data engineering projects coming soon (ETL pipelines, Airflow workflows).*
+Cleaned and analyzed mutual fund data with Python and Pandas, and built an
+interactive Power BI dashboard.
 
 ## 🌱 Currently Learning
 Building end-to-end ETL pipelines with Apache Airflow and PostgreSQL.
 
 ## 📫 Connect with me
-- LinkedIn: www.linkedin.com/in/
-muktapardikar
-
-
+- LinkedIn: [linkedin.com/in/muktapardikar](https://www.linkedin.com/in/muktapardikar)
