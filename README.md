@@ -1,4 +1,4 @@
-# Hi, I'm Mukta Pardikar 
+# Hi, I'm Mukta Pardikar
 
 Aspiring **Data Engineer** who enjoys building data pipelines, cleaning messy data,
 and turning it into clear insights and dashboards.
@@ -28,6 +28,9 @@ transforms it with Pandas, and loads it into SQLite. Orchestrated hourly with Ap
 - **[Mutual Fund Data Analysis](https://github.com/mukspardikar-cmd/mutual-fund-data-analysis)** —
 Cleaned, explored and scored 814 Indian mutual funds to rank a Top 30, and built an
 interactive Power BI dashboard.
+- **[PhonePe Pulse Power BI Dashboard](https://github.com/mukspardikar-cmd/PhonePe-Pulse-PowerBI-Dashboard)** —
+Interactive Power BI geo-dashboard on PhonePe Pulse digital-payments data (2018–2022), with
+a star-schema model, 16 DAX measures, YoY and CAGR growth, and 11 dropdown filters.
 - **[Ola Ride Insights](https://github.com/mukspardikar-cmd/ola-ride-insights)** —
 SQL, EDA, Power BI and Streamlit analytics on 103K Ola ride bookings (Bengaluru, July 2024).
 
